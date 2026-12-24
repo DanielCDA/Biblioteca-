@@ -2,7 +2,7 @@ package app;
 
 import modelo.Livro;
 
-public class java -cp . app.MainMain {
+public class Main {
     public static void main(String[] args) {
         // Criação de livros
         Livro livro1 = new Livro(1, 2020, "Livro A", "Autor A", "123456789");
