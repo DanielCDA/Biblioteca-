@@ -1,5 +1,7 @@
 
-interface Emprestavel 
+package interfaces;
+
+public interface Emprestavel
 {
     boolean estaDisponivel();
     void emprestar();

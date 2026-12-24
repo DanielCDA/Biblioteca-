@@ -1,1 +1,3 @@
-enum EstadoEmprestimo { ATIVO, DEVOLVIDO}
+package modelo;
+
+public enum EstadoEmprestimo { ATIVO, DEVOLVIDO }
