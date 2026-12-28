@@ -42,7 +42,7 @@ public class Biblioteca
             livro.setDisponivel(false);
             return emprestimo;
         } else {
-            throw new IllegalStateException("Livro não disponível para empréstimo");
+            throw new LivroIndisponivelException("Livro não disponível para empréstimo");
         }
     }
 
